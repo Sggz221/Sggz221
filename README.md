@@ -6,7 +6,7 @@ I build robust, scalable services, mainly with Java and Spring Boot, and I care 
 
 I'm currently expanding my skill set with new technologies, with a particular focus on how to integrate AI into real-world software.
 
-My portfolio is live at **[sggz221.github.io](https://sggz221.github.io/en/)**. It opens in a working terminal, and a talking ball of dots shows you around. Built with Astro, TypeScript and WebGL, with help from Claude Code.
+My portfolio is live at **[sggz221.github.io](https://sggz221.github.io/en/)**. Best enjoyed with sound.
 
 <p align="left">
   <a href="https://sggz221.github.io/en/" target="_blank">
